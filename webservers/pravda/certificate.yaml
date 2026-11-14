@@ -7,7 +7,7 @@ spec:
     - "pravda.lenin.nu"
   secretName: secret-pravda-lenin-nu
   issuerRef:
-    name: letsencrypt-prod-shortlived
+    name: letsencrypt-staging
     kind: ClusterIssuer
   privateKey:
     rotationPolicy: Always
