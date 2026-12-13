@@ -4,3 +4,4 @@ resources:
  - service/ingressroute.yaml
  - deployment.yaml
  - service/certificate.yaml
+ - service/tlsoption.yaml
